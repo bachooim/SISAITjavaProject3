@@ -14,9 +14,6 @@ public class Main {
             for(int j=2*i-1; j>0; j--) {
                 System.out.print("*");
             }
-            for(int j=N; j>=i+1; j--) {
-                System.out.print(" ");
-            }
             System.out.println();
         }
     }
